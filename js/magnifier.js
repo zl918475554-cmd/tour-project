@@ -3,7 +3,7 @@
 
     var Magnifier = function(options) {
         this.options = {
-            selector: '.tour figure img, .scenery figure img',
+            selector: '.tour figure img, figure.tour img, .scenery figure img',
             zoomLevel: 2.5,
             magnifierWidth: 200,
             magnifierHeight: 200
